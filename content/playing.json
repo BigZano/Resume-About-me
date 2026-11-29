@@ -1,17 +1,13 @@
 {
-  "fetched_at": "2026-11-29T02:01:58Z",
+  "fetched_at": "2026-11-29T14:11:43Z",
   "games": [
     {
       "name": "Hades II",
-      "hours_2weeks": 26.9
+      "hours_2weeks": 25.0
     },
     {
       "name": "Destiny 2",
       "hours_2weeks": 14.1
-    },
-    {
-      "name": "Valor Mortis",
-      "hours_2weeks": 2.0
     },
     {
       "name": "Warhammer 40,000: Space Marine 2",
