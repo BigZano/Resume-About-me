@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-11-30T09:49:52Z",
+  "fetched_at": "2026-12-01T23:47:49Z",
   "games": [
     {
       "name": "Hades II",
-      "hours_2weeks": 21.0
+      "hours_2weeks": 20.1
     },
     {
       "name": "Destiny 2",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Hades",
-      "hours_2weeks": 0.3
+      "hours_2weeks": 0.1
     }
   ]
 }
