@@ -1,45 +1,55 @@
 {
-  "fetched_at": "2026-11-24T01:38:35Z",
+  "fetched_at": "2026-12-04T01:58:34Z",
   "tracks": [
     {
       "artist": "Trivium",
-      "title": "Jor\u014dgumo"
+      "title": "Blackout The Dawn",
+      "plays": 4
+    },
+    {
+      "artist": "Sylosis",
+      "title": "Erased",
+      "plays": 3
+    },
+    {
+      "artist": "Mastodon",
+      "title": "Snakes for Dinner",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "Crown In The Grave"
+      "title": "Death Throes",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "Dead Inside Of Me"
+      "title": "Paradise Of Sinners",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "The Terror"
+      "title": "Lie Of It All",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "The Haunting Never Ends"
+      "title": "The Haunting Never Ends",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "Like A Sword Over Damocles"
+      "title": "The Terror",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "Death Throes"
+      "title": "Dead Inside Of Me",
+      "plays": 3
     },
     {
       "artist": "Trivium",
-      "title": "Paradise Of Sinners"
-    },
-    {
-      "artist": "Trivium",
-      "title": "Blackout The Dawn"
-    },
-    {
-      "artist": "Trivium",
-      "title": "Lie Of It All"
+      "title": "Crown In The Grave",
+      "plays": 3
     }
   ]
 }
