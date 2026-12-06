@@ -1,6 +1,11 @@
 {
-  "fetched_at": "2026-12-04T23:52:45Z",
+  "fetched_at": "2026-12-06T02:18:10Z",
   "tracks": [
+    {
+      "artist": "Mastodon",
+      "title": "Steambreather",
+      "plays": 3
+    },
     {
       "artist": "Archspire",
       "title": "Golden Mouth of Ruin",
@@ -27,28 +32,23 @@
       "plays": 3
     },
     {
-      "artist": "Chevelle",
-      "title": "Comfortable Liar",
+      "artist": "Trivium",
+      "title": "Catastrophist",
       "plays": 2
     },
     {
-      "artist": "Soil",
-      "title": "Halo",
+      "artist": "Mastodon",
+      "title": "Pushing the Tides",
       "plays": 2
     },
     {
-      "artist": "Shadow of Intent",
-      "title": "Underneath a Sullen Moon",
+      "artist": "Orbit Culture",
+      "title": "Mast of the World",
       "plays": 2
     },
     {
-      "artist": "Lorna Shore",
-      "title": "Of the Abyss",
-      "plays": 2
-    },
-    {
-      "artist": "Sylosis",
-      "title": "Deadwood",
+      "artist": "Trivium",
+      "title": "Down from the Sky",
       "plays": 2
     }
   ]
