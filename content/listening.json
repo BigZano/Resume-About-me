@@ -1,6 +1,11 @@
 {
-  "fetched_at": "2026-12-06T02:18:10Z",
+  "fetched_at": "2026-12-06T23:18:56Z",
   "tracks": [
+    {
+      "artist": "Trivium",
+      "title": "Blackout The Dawn",
+      "plays": 3
+    },
     {
       "artist": "Mastodon",
       "title": "Steambreather",
@@ -22,33 +27,28 @@
       "plays": 3
     },
     {
-      "artist": "Mastodon",
-      "title": "Snakes for Dinner",
-      "plays": 3
-    },
-    {
-      "artist": "Trivium",
-      "title": "Blackout The Dawn",
-      "plays": 3
-    },
-    {
-      "artist": "Trivium",
-      "title": "Catastrophist",
+      "artist": "SION",
+      "title": "The Blade",
       "plays": 2
     },
     {
-      "artist": "Mastodon",
-      "title": "Pushing the Tides",
-      "plays": 2
-    },
-    {
-      "artist": "Orbit Culture",
-      "title": "Mast of the World",
+      "artist": "Soilwork",
+      "title": "Death Diviner",
       "plays": 2
     },
     {
       "artist": "Trivium",
-      "title": "Down from the Sky",
+      "title": "Death Throes",
+      "plays": 2
+    },
+    {
+      "artist": "Trivium",
+      "title": "Paradise Of Sinners",
+      "plays": 2
+    },
+    {
+      "artist": "Trivium",
+      "title": "Lie Of It All",
       "plays": 2
     }
   ]
