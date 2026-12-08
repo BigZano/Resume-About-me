@@ -1,14 +1,9 @@
 {
-  "fetched_at": "2026-12-06T23:18:56Z",
+  "fetched_at": "2026-12-08T02:56:49Z",
   "tracks": [
     {
-      "artist": "Trivium",
-      "title": "Blackout The Dawn",
-      "plays": 3
-    },
-    {
-      "artist": "Mastodon",
-      "title": "Steambreather",
+      "artist": "Orbit Culture",
+      "title": "Redfog",
       "plays": 3
     },
     {
@@ -17,38 +12,43 @@
       "plays": 3
     },
     {
-      "artist": "Trivium",
-      "title": "And Sadness Will Sear",
-      "plays": 3
+      "artist": "System Of A Down",
+      "title": "Hypnotize",
+      "plays": 2
     },
     {
       "artist": "Sylosis",
-      "title": "Erased",
-      "plays": 3
+      "title": "Poison for the Lost",
+      "plays": 2
     },
     {
-      "artist": "SION",
-      "title": "The Blade",
+      "artist": "Sylosis",
+      "title": "Pariahs",
+      "plays": 2
+    },
+    {
+      "artist": "thrown",
+      "title": "nights",
+      "plays": 2
+    },
+    {
+      "artist": "Slayer",
+      "title": "Payback",
       "plays": 2
     },
     {
       "artist": "Soilwork",
-      "title": "Death Diviner",
+      "title": "Distortion Sleep",
+      "plays": 2
+    },
+    {
+      "artist": "Cannibal Corpse",
+      "title": "Scourge of Iron",
       "plays": 2
     },
     {
       "artist": "Trivium",
-      "title": "Death Throes",
-      "plays": 2
-    },
-    {
-      "artist": "Trivium",
-      "title": "Paradise Of Sinners",
-      "plays": 2
-    },
-    {
-      "artist": "Trivium",
-      "title": "Lie Of It All",
+      "title": "Bury Me With My Screams",
       "plays": 2
     }
   ]
