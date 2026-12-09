@@ -1,54 +1,54 @@
 {
-  "fetched_at": "2026-12-08T02:56:49Z",
+  "fetched_at": "2026-12-09T02:33:23Z",
   "tracks": [
+    {
+      "artist": "Primus",
+      "title": "Jerry Was A Race Car Driver",
+      "plays": 3
+    },
+    {
+      "artist": "Soilwork",
+      "title": "Death Diviner",
+      "plays": 3
+    },
+    {
+      "artist": "Sylosis",
+      "title": "Soured Ground",
+      "plays": 3
+    },
     {
       "artist": "Orbit Culture",
       "title": "Redfog",
       "plays": 3
     },
     {
-      "artist": "Archspire",
-      "title": "Golden Mouth of Ruin",
-      "plays": 3
-    },
-    {
-      "artist": "System Of A Down",
-      "title": "Hypnotize",
+      "artist": "Mastodon",
+      "title": "The Beast",
       "plays": 2
     },
     {
-      "artist": "Sylosis",
-      "title": "Poison for the Lost",
-      "plays": 2
-    },
-    {
-      "artist": "Sylosis",
-      "title": "Pariahs",
-      "plays": 2
-    },
-    {
-      "artist": "thrown",
-      "title": "nights",
-      "plays": 2
-    },
-    {
-      "artist": "Slayer",
-      "title": "Payback",
-      "plays": 2
-    },
-    {
-      "artist": "Soilwork",
-      "title": "Distortion Sleep",
-      "plays": 2
-    },
-    {
-      "artist": "Cannibal Corpse",
-      "title": "Scourge of Iron",
+      "artist": "Terror Reid",
+      "title": "WAT IM KNOWN FO",
       "plays": 2
     },
     {
       "artist": "Trivium",
-      "title": "Bury Me With My Screams",
+      "title": "Like Light to the Flies",
+      "plays": 2
+    },
+    {
+      "artist": "Machine Head",
+      "title": "Now We Die",
+      "plays": 2
+    },
+    {
+      "artist": "Sylosis",
+      "title": "Erased",
+      "plays": 2
+    },
+    {
+      "artist": "Trivium",
+      "title": "Bleed Into Me",
       "plays": 2
     }
   ]
