@@ -1,9 +1,19 @@
 {
-  "fetched_at": "2026-12-09T02:33:23Z",
+  "fetched_at": "2026-12-10T09:31:22Z",
   "tracks": [
     {
-      "artist": "Primus",
-      "title": "Jerry Was A Race Car Driver",
+      "artist": "Sylosis",
+      "title": "Spared From The Guillotine",
+      "plays": 3
+    },
+    {
+      "artist": "Gojira",
+      "title": "Vacuity",
+      "plays": 3
+    },
+    {
+      "artist": "Orbit Culture",
+      "title": "Inferna",
       "plays": 3
     },
     {
@@ -22,33 +32,23 @@
       "plays": 3
     },
     {
-      "artist": "Mastodon",
-      "title": "The Beast",
-      "plays": 2
-    },
-    {
-      "artist": "Terror Reid",
-      "title": "WAT IM KNOWN FO",
-      "plays": 2
-    },
-    {
       "artist": "Trivium",
-      "title": "Like Light to the Flies",
+      "title": "Silence in the Snow",
       "plays": 2
     },
     {
-      "artist": "Machine Head",
-      "title": "Now We Die",
+      "artist": "Speed",
+      "title": "KILL CAP",
       "plays": 2
     },
     {
-      "artist": "Sylosis",
-      "title": "Erased",
+      "artist": "Pearl Jam",
+      "title": "Even Flow",
       "plays": 2
     },
     {
-      "artist": "Trivium",
-      "title": "Bleed Into Me",
+      "artist": "CES Cru",
+      "title": "Wavy",
       "plays": 2
     }
   ]

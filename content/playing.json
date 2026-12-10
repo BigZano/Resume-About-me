@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-09T02:33:25Z",
+  "fetched_at": "2026-12-10T09:31:23Z",
   "games": [
     {
       "name": "Destiny 2",
-      "hours_2weeks": 14.1
+      "hours_2weeks": 6.5
+    },
+    {
+      "name": "Clive Barker's Hellraiser: Revival",
+      "hours_2weeks": 0.6
     },
     {
       "name": "Hades II",
-      "hours_2weeks": 1.4
-    },
-    {
-      "name": "Hades",
-      "hours_2weeks": 0.1
+      "hours_2weeks": 0.2
     }
   ]
 }
