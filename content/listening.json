@@ -1,20 +1,10 @@
 {
-  "fetched_at": "2026-12-10T09:31:22Z",
+  "fetched_at": "2026-12-11T06:34:22Z",
   "tracks": [
     {
-      "artist": "Sylosis",
-      "title": "Spared From The Guillotine",
-      "plays": 3
-    },
-    {
-      "artist": "Gojira",
-      "title": "Vacuity",
-      "plays": 3
-    },
-    {
-      "artist": "Orbit Culture",
-      "title": "Inferna",
-      "plays": 3
+      "artist": "Trivium",
+      "title": "Bury Me With My Screams",
+      "plays": 4
     },
     {
       "artist": "Soilwork",
@@ -27,28 +17,38 @@
       "plays": 3
     },
     {
+      "artist": "Mastodon",
+      "title": "Steambreather",
+      "plays": 3
+    },
+    {
+      "artist": "Sylosis",
+      "title": "Spared From The Guillotine",
+      "plays": 3
+    },
+    {
+      "artist": "Orbit Culture",
+      "title": "Inferna",
+      "plays": 3
+    },
+    {
       "artist": "Orbit Culture",
       "title": "Redfog",
       "plays": 3
     },
     {
-      "artist": "Trivium",
-      "title": "Silence in the Snow",
+      "artist": "Orbit Culture",
+      "title": "Bloodhound",
       "plays": 2
     },
     {
-      "artist": "Speed",
-      "title": "KILL CAP",
+      "artist": "Primus",
+      "title": "Too Many Puppies",
       "plays": 2
     },
     {
-      "artist": "Pearl Jam",
-      "title": "Even Flow",
-      "plays": 2
-    },
-    {
-      "artist": "CES Cru",
-      "title": "Wavy",
+      "artist": "Terror Reid",
+      "title": "IN MY HEAD",
       "plays": 2
     }
   ]
