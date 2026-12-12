@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-11T06:34:22Z",
+  "fetched_at": "2026-12-12T20:41:55Z",
   "tracks": [
     {
-      "artist": "Trivium",
-      "title": "Bury Me With My Screams",
-      "plays": 4
+      "artist": "Orbit Culture",
+      "title": "Strangler",
+      "plays": 3
     },
     {
       "artist": "Soilwork",
@@ -22,33 +22,33 @@
       "plays": 3
     },
     {
+      "artist": "Trivium",
+      "title": "Bury Me With My Screams",
+      "plays": 3
+    },
+    {
       "artist": "Sylosis",
       "title": "Spared From The Guillotine",
       "plays": 3
     },
     {
-      "artist": "Orbit Culture",
-      "title": "Inferna",
-      "plays": 3
-    },
-    {
-      "artist": "Orbit Culture",
-      "title": "Redfog",
-      "plays": 3
-    },
-    {
-      "artist": "Orbit Culture",
-      "title": "Bloodhound",
+      "artist": "Machine Head",
+      "title": "Halo",
       "plays": 2
     },
     {
-      "artist": "Primus",
-      "title": "Too Many Puppies",
+      "artist": "Bodysnatcher",
+      "title": "Black of My Eyes",
       "plays": 2
     },
     {
-      "artist": "Terror Reid",
-      "title": "IN MY HEAD",
+      "artist": "thrown",
+      "title": "nights",
+      "plays": 2
+    },
+    {
+      "artist": "Godhand",
+      "title": "More Than A Hairline Fracture",
       "plays": 2
     }
   ]
