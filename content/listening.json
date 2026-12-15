@@ -1,54 +1,54 @@
 {
-  "fetched_at": "2026-12-14T00:49:31Z",
+  "fetched_at": "2026-12-15T13:17:30Z",
   "tracks": [
+    {
+      "artist": "Orbit Culture",
+      "title": "Inferna",
+      "plays": 3
+    },
+    {
+      "artist": "Orbit Culture",
+      "title": "Bloodhound",
+      "plays": 3
+    },
     {
       "artist": "Orbit Culture",
       "title": "Strangler",
       "plays": 3
     },
     {
-      "artist": "Trivium",
-      "title": "Bury Me With My Screams",
-      "plays": 3
-    },
-    {
-      "artist": "Shadow of Intent",
-      "title": "Vehement Draconian Vengeance",
+      "artist": "Terror Reid",
+      "title": "Kill the Rich",
       "plays": 2
     },
     {
-      "artist": "Machine Head",
-      "title": "Halo",
+      "artist": "Architects",
+      "title": "Impermanence",
       "plays": 2
     },
     {
-      "artist": "Bodysnatcher",
-      "title": "Black of My Eyes",
+      "artist": "Orphan",
+      "title": "S.B.C",
       "plays": 2
     },
     {
-      "artist": "thrown",
-      "title": "nights",
+      "artist": "LOCKED SHUT",
+      "title": "Toothache",
       "plays": 2
     },
     {
-      "artist": "Godhand",
-      "title": "More Than A Hairline Fracture",
+      "artist": "Gojira",
+      "title": "Adoration for none",
       "plays": 2
     },
     {
-      "artist": "Fit For An Autopsy",
-      "title": "The Wretch",
+      "artist": "Sylosis",
+      "title": "Erased",
       "plays": 2
     },
     {
       "artist": "Fit For An Autopsy",
-      "title": "When The Bulbs Burn Out",
-      "plays": 2
-    },
-    {
-      "artist": "Orbit Culture",
-      "title": "Bloodhound",
+      "title": "It Comes For You",
       "plays": 2
     }
   ]
