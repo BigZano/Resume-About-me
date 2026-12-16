@@ -1,17 +1,13 @@
 {
-  "fetched_at": "2026-12-15T13:17:31Z",
+  "fetched_at": "2026-12-16T19:25:28Z",
   "games": [
     {
       "name": "Path of Exile 2",
-      "hours_2weeks": 19.2
+      "hours_2weeks": 23.5
     },
     {
       "name": "Clive Barker's Hellraiser: Revival",
       "hours_2weeks": 0.6
-    },
-    {
-      "name": "Hades II",
-      "hours_2weeks": 0.2
     }
   ]
 }

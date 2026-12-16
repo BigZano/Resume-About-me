@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-15T13:17:30Z",
+  "fetched_at": "2026-12-16T19:25:27Z",
   "tracks": [
     {
-      "artist": "Orbit Culture",
-      "title": "Inferna",
+      "artist": "Trivium",
+      "title": "Bury Me With My Screams",
       "plays": 3
     },
     {
@@ -13,8 +13,33 @@
     },
     {
       "artist": "Orbit Culture",
+      "title": "Mast of the World",
+      "plays": 2
+    },
+    {
+      "artist": "Mastodon",
+      "title": "High Road",
+      "plays": 2
+    },
+    {
+      "artist": "Sylosis",
+      "title": "The New Flesh",
+      "plays": 2
+    },
+    {
+      "artist": "Bleed From Within",
+      "title": "A Hope in Hell",
+      "plays": 2
+    },
+    {
+      "artist": "Orbit Culture",
       "title": "Strangler",
-      "plays": 3
+      "plays": 2
+    },
+    {
+      "artist": "Job For A Cowboy",
+      "title": "The Agony Seeping Storm",
+      "plays": 2
     },
     {
       "artist": "Terror Reid",
@@ -24,31 +49,6 @@
     {
       "artist": "Architects",
       "title": "Impermanence",
-      "plays": 2
-    },
-    {
-      "artist": "Orphan",
-      "title": "S.B.C",
-      "plays": 2
-    },
-    {
-      "artist": "LOCKED SHUT",
-      "title": "Toothache",
-      "plays": 2
-    },
-    {
-      "artist": "Gojira",
-      "title": "Adoration for none",
-      "plays": 2
-    },
-    {
-      "artist": "Sylosis",
-      "title": "Erased",
-      "plays": 2
-    },
-    {
-      "artist": "Fit For An Autopsy",
-      "title": "It Comes For You",
       "plays": 2
     }
   ]
