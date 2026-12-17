@@ -1,54 +1,54 @@
 {
-  "fetched_at": "2026-12-16T19:25:27Z",
+  "fetched_at": "2026-12-17T18:23:30Z",
   "tracks": [
-    {
-      "artist": "Trivium",
-      "title": "Bury Me With My Screams",
-      "plays": 3
-    },
     {
       "artist": "Orbit Culture",
       "title": "Bloodhound",
+      "plays": 4
+    },
+    {
+      "artist": "Token",
+      "title": "YouTube Rapper - Bonus",
       "plays": 3
     },
     {
-      "artist": "Orbit Culture",
-      "title": "Mast of the World",
+      "artist": "Trivium",
+      "title": "In The Court Of The Dragon",
+      "plays": 3
+    },
+    {
+      "artist": "thrown",
+      "title": "nights",
       "plays": 2
     },
     {
-      "artist": "Mastodon",
-      "title": "High Road",
+      "artist": "Soilwork",
+      "title": "Death Diviner",
       "plays": 2
     },
     {
-      "artist": "Sylosis",
-      "title": "The New Flesh",
+      "artist": "Orphan",
+      "title": "Dying Light",
       "plays": 2
     },
     {
-      "artist": "Bleed From Within",
-      "title": "A Hope in Hell",
+      "artist": "Godhand",
+      "title": "More Than A Hairline Fracture",
       "plays": 2
     },
     {
-      "artist": "Orbit Culture",
-      "title": "Strangler",
+      "artist": "Shadow of Intent",
+      "title": "Gravesinger",
       "plays": 2
     },
     {
-      "artist": "Job For A Cowboy",
-      "title": "The Agony Seeping Storm",
+      "artist": "Trivium",
+      "title": "And Sadness Will Sear",
       "plays": 2
     },
     {
-      "artist": "Terror Reid",
-      "title": "Kill the Rich",
-      "plays": 2
-    },
-    {
-      "artist": "Architects",
-      "title": "Impermanence",
+      "artist": "Suicide Silence",
+      "title": "Unanswered",
       "plays": 2
     }
   ]
