@@ -1,10 +1,15 @@
 {
-  "fetched_at": "2026-12-17T18:23:30Z",
+  "fetched_at": "2026-12-18T15:43:35Z",
   "tracks": [
     {
-      "artist": "Orbit Culture",
-      "title": "Bloodhound",
+      "artist": "A Perfect Circle",
+      "title": "Weak And Powerless",
       "plays": 4
+    },
+    {
+      "artist": "All Shall Perish",
+      "title": "Wage Slaves",
+      "plays": 3
     },
     {
       "artist": "Token",
@@ -17,38 +22,33 @@
       "plays": 3
     },
     {
-      "artist": "thrown",
-      "title": "nights",
+      "artist": "Boundaries",
+      "title": "Malconscience",
       "plays": 2
     },
     {
-      "artist": "Soilwork",
-      "title": "Death Diviner",
+      "artist": "Finishing Move Inc.",
+      "title": "The High Council",
       "plays": 2
     },
     {
-      "artist": "Orphan",
-      "title": "Dying Light",
+      "artist": "Incubus",
+      "title": "New Skin",
       "plays": 2
     },
     {
-      "artist": "Godhand",
-      "title": "More Than A Hairline Fracture",
+      "artist": "Denzel Curry",
+      "title": "BLACK FLAG FREESTYLE (with That Mexican OT)",
       "plays": 2
     },
     {
-      "artist": "Shadow of Intent",
-      "title": "Gravesinger",
+      "artist": "Archspire",
+      "title": "Golden Mouth of Ruin",
       "plays": 2
     },
     {
-      "artist": "Trivium",
-      "title": "And Sadness Will Sear",
-      "plays": 2
-    },
-    {
-      "artist": "Suicide Silence",
-      "title": "Unanswered",
+      "artist": "Malevolence",
+      "title": "Trenches",
       "plays": 2
     }
   ]
