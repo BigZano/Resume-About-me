@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-18T15:43:35Z",
+  "fetched_at": "2026-12-19T14:57:54Z",
   "tracks": [
+    {
+      "artist": "Gojira",
+      "title": "Oroborus",
+      "plays": 5
+    },
     {
       "artist": "A Perfect Circle",
       "title": "Weak And Powerless",
       "plays": 4
-    },
-    {
-      "artist": "All Shall Perish",
-      "title": "Wage Slaves",
-      "plays": 3
     },
     {
       "artist": "Token",
@@ -22,6 +22,26 @@
       "plays": 3
     },
     {
+      "artist": "Wrekonize",
+      "title": "It Goes Up Freestyle",
+      "plays": 2
+    },
+    {
+      "artist": "Lorna Shore",
+      "title": "To the Hellfire",
+      "plays": 2
+    },
+    {
+      "artist": "Lamb of God",
+      "title": "Redneck",
+      "plays": 2
+    },
+    {
+      "artist": "Godhand",
+      "title": "Constant State of Worst Case Scenario",
+      "plays": 2
+    },
+    {
       "artist": "Boundaries",
       "title": "Malconscience",
       "plays": 2
@@ -29,26 +49,6 @@
     {
       "artist": "Finishing Move Inc.",
       "title": "The High Council",
-      "plays": 2
-    },
-    {
-      "artist": "Incubus",
-      "title": "New Skin",
-      "plays": 2
-    },
-    {
-      "artist": "Denzel Curry",
-      "title": "BLACK FLAG FREESTYLE (with That Mexican OT)",
-      "plays": 2
-    },
-    {
-      "artist": "Archspire",
-      "title": "Golden Mouth of Ruin",
-      "plays": 2
-    },
-    {
-      "artist": "Malevolence",
-      "title": "Trenches",
       "plays": 2
     }
   ]
