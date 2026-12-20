@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T14:57:54Z",
+  "fetched_at": "2026-12-20T15:13:28Z",
   "tracks": [
     {
       "artist": "Gojira",
@@ -22,6 +22,26 @@
       "plays": 3
     },
     {
+      "artist": "Orbit Culture",
+      "title": "North Star of Nija",
+      "plays": 2
+    },
+    {
+      "artist": "Soilwork",
+      "title": "Death Diviner",
+      "plays": 2
+    },
+    {
+      "artist": "Fit For An Autopsy",
+      "title": "Your Pain Is Mine",
+      "plays": 2
+    },
+    {
+      "artist": "CES Cru",
+      "title": "Lotus",
+      "plays": 2
+    },
+    {
       "artist": "Wrekonize",
       "title": "It Goes Up Freestyle",
       "plays": 2
@@ -29,26 +49,6 @@
     {
       "artist": "Lorna Shore",
       "title": "To the Hellfire",
-      "plays": 2
-    },
-    {
-      "artist": "Lamb of God",
-      "title": "Redneck",
-      "plays": 2
-    },
-    {
-      "artist": "Godhand",
-      "title": "Constant State of Worst Case Scenario",
-      "plays": 2
-    },
-    {
-      "artist": "Boundaries",
-      "title": "Malconscience",
-      "plays": 2
-    },
-    {
-      "artist": "Finishing Move Inc.",
-      "title": "The High Council",
       "plays": 2
     }
   ]
