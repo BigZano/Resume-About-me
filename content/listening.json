@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T15:13:28Z",
+  "fetched_at": "2026-12-21T18:53:56Z",
   "tracks": [
     {
       "artist": "Gojira",
@@ -12,6 +12,21 @@
       "plays": 4
     },
     {
+      "artist": "Trivium",
+      "title": "Feast Of Fire",
+      "plays": 3
+    },
+    {
+      "artist": "Fit For An Autopsy",
+      "title": "Red Horizon",
+      "plays": 3
+    },
+    {
+      "artist": "Job For A Cowboy",
+      "title": "The Agony Seeping Storm",
+      "plays": 3
+    },
+    {
       "artist": "Token",
       "title": "YouTube Rapper - Bonus",
       "plays": 3
@@ -22,33 +37,18 @@
       "plays": 3
     },
     {
+      "artist": "SION",
+      "title": "The Blade",
+      "plays": 2
+    },
+    {
+      "artist": "Mastodon",
+      "title": "Snakes for Dinner",
+      "plays": 2
+    },
+    {
       "artist": "Orbit Culture",
-      "title": "North Star of Nija",
-      "plays": 2
-    },
-    {
-      "artist": "Soilwork",
-      "title": "Death Diviner",
-      "plays": 2
-    },
-    {
-      "artist": "Fit For An Autopsy",
-      "title": "Your Pain Is Mine",
-      "plays": 2
-    },
-    {
-      "artist": "CES Cru",
-      "title": "Lotus",
-      "plays": 2
-    },
-    {
-      "artist": "Wrekonize",
-      "title": "It Goes Up Freestyle",
-      "plays": 2
-    },
-    {
-      "artist": "Lorna Shore",
-      "title": "To the Hellfire",
+      "title": "Redfog",
       "plays": 2
     }
   ]
