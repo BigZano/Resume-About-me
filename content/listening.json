@@ -1,19 +1,14 @@
 {
-  "fetched_at": "2026-12-21T18:53:56Z",
+  "fetched_at": "2026-12-22T19:53:54Z",
   "tracks": [
     {
       "artist": "Gojira",
       "title": "Oroborus",
-      "plays": 5
-    },
-    {
-      "artist": "A Perfect Circle",
-      "title": "Weak And Powerless",
       "plays": 4
     },
     {
-      "artist": "Trivium",
-      "title": "Feast Of Fire",
+      "artist": "Gojira",
+      "title": "Embrace the world",
       "plays": 3
     },
     {
@@ -22,13 +17,8 @@
       "plays": 3
     },
     {
-      "artist": "Job For A Cowboy",
-      "title": "The Agony Seeping Storm",
-      "plays": 3
-    },
-    {
-      "artist": "Token",
-      "title": "YouTube Rapper - Bonus",
+      "artist": "A Perfect Circle",
+      "title": "Weak And Powerless",
       "plays": 3
     },
     {
@@ -37,18 +27,28 @@
       "plays": 3
     },
     {
-      "artist": "SION",
-      "title": "The Blade",
+      "artist": "Fit For An Autopsy",
+      "title": "When The Bulbs Burn Out",
       "plays": 2
     },
     {
-      "artist": "Mastodon",
-      "title": "Snakes for Dinner",
+      "artist": "Trivium",
+      "title": "Bury Me With My Screams",
       "plays": 2
     },
     {
-      "artist": "Orbit Culture",
-      "title": "Redfog",
+      "artist": "Rev Theory",
+      "title": "Hell Yeah",
+      "plays": 2
+    },
+    {
+      "artist": "Bleed From Within",
+      "title": "A Hope in Hell",
+      "plays": 2
+    },
+    {
+      "artist": "CES Cru",
+      "title": "When Worlds Collide",
       "plays": 2
     }
   ]
