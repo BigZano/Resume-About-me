@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-23T19:34:45Z",
+  "fetched_at": "2026-12-24T19:29:54Z",
   "tracks": [
-    {
-      "artist": "Fit For An Autopsy",
-      "title": "Black Mammoth",
-      "plays": 4
-    },
     {
       "artist": "Gojira",
       "title": "Oroborus",
       "plays": 4
     },
     {
-      "artist": "While She Sleeps",
-      "title": "YOU ARE ALL YOU NEED",
+      "artist": "Spiritbox",
+      "title": "Perfect Soul",
       "plays": 3
     },
     {
-      "artist": "Murs",
-      "title": "Okey Dog",
+      "artist": "Sylosis",
+      "title": "Beneath The Surface",
+      "plays": 3
+    },
+    {
+      "artist": "While She Sleeps",
+      "title": "YOU ARE ALL YOU NEED",
       "plays": 3
     },
     {
@@ -27,13 +27,8 @@
       "plays": 3
     },
     {
-      "artist": "Soilwork",
-      "title": "Death Diviner",
-      "plays": 3
-    },
-    {
       "artist": "Fit For An Autopsy",
-      "title": "Your Pain Is Mine",
+      "title": "Black Mammoth",
       "plays": 3
     },
     {
@@ -42,14 +37,19 @@
       "plays": 3
     },
     {
-      "artist": "Gojira",
-      "title": "Embrace the world",
-      "plays": 3
-    },
-    {
       "artist": "Fit For An Autopsy",
       "title": "Red Horizon",
       "plays": 3
+    },
+    {
+      "artist": "A Perfect Circle",
+      "title": "Weak And Powerless",
+      "plays": 3
+    },
+    {
+      "artist": "DevilDriver",
+      "title": "Hold Back the Day",
+      "plays": 2
     }
   ]
 }
