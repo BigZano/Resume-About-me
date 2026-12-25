@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T19:29:54Z",
+  "fetched_at": "2026-12-25T16:31:27Z",
   "tracks": [
     {
       "artist": "Gojira",
@@ -7,23 +7,18 @@
       "plays": 4
     },
     {
+      "artist": "DevilDriver",
+      "title": "Hold Back the Day",
+      "plays": 3
+    },
+    {
       "artist": "Spiritbox",
       "title": "Perfect Soul",
       "plays": 3
     },
     {
-      "artist": "Sylosis",
-      "title": "Beneath The Surface",
-      "plays": 3
-    },
-    {
       "artist": "While She Sleeps",
       "title": "YOU ARE ALL YOU NEED",
-      "plays": 3
-    },
-    {
-      "artist": "Orbit Culture",
-      "title": "North Star of Nija",
       "plays": 3
     },
     {
@@ -37,18 +32,23 @@
       "plays": 3
     },
     {
+      "artist": "Orbit Culture",
+      "title": "The Tales of War",
+      "plays": 2
+    },
+    {
       "artist": "Fit For An Autopsy",
-      "title": "Red Horizon",
-      "plays": 3
+      "title": "It Comes For You",
+      "plays": 2
     },
     {
-      "artist": "A Perfect Circle",
-      "title": "Weak And Powerless",
-      "plays": 3
+      "artist": "Lorna Shore",
+      "title": "To the Hellfire",
+      "plays": 2
     },
     {
-      "artist": "DevilDriver",
-      "title": "Hold Back the Day",
+      "artist": "Sylosis",
+      "title": "Beneath The Surface",
       "plays": 2
     }
   ]
