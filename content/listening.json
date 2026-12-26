@@ -1,10 +1,25 @@
 {
-  "fetched_at": "2026-12-25T16:31:27Z",
+  "fetched_at": "2026-12-26T15:39:46Z",
   "tracks": [
     {
-      "artist": "Gojira",
-      "title": "Oroborus",
-      "plays": 4
+      "artist": "Trivium",
+      "title": "Struck Dead",
+      "plays": 3
+    },
+    {
+      "artist": "Murs",
+      "title": "Okey Dog",
+      "plays": 3
+    },
+    {
+      "artist": "Fit For An Autopsy",
+      "title": "Red Horizon",
+      "plays": 3
+    },
+    {
+      "artist": "Orbit Culture",
+      "title": "The Tales of War",
+      "plays": 3
     },
     {
       "artist": "DevilDriver",
@@ -32,23 +47,8 @@
       "plays": 3
     },
     {
-      "artist": "Orbit Culture",
-      "title": "The Tales of War",
-      "plays": 2
-    },
-    {
-      "artist": "Fit For An Autopsy",
-      "title": "It Comes For You",
-      "plays": 2
-    },
-    {
-      "artist": "Lorna Shore",
-      "title": "To the Hellfire",
-      "plays": 2
-    },
-    {
-      "artist": "Sylosis",
-      "title": "Beneath The Surface",
+      "artist": "Trivium",
+      "title": "Pull Me from the Void",
       "plays": 2
     }
   ]
